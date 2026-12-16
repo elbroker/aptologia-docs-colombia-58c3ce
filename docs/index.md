@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina — Aptología (1453 estudios)
+# Estudios de vivienda: Colombia — Aptología (1454 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1419,6 +1419,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Santa Fe capital (Argentina) vs Vicente Pires (Brasil): Vicente Pires (Brasil) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-santa-fe-capital-ar-vs-vicente-pires-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-santa-fe-capital-ar-vs-vicente-pires-br>
 - [Venta en Santa María (Argentina) vs Surrey (Canadá): Surrey (Canadá) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-santa-maria-ar-vs-surrey-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-santa-maria-ar-vs-surrey-ca>
 - [Venta en Santa Teresita (Argentina) vs Santarém (Portugal): Santarém (Portugal) es 8,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-santa-teresita-ar-vs-santarem-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-santa-teresita-ar-vs-santarem-pt>
+- [Venta en Soacha (Colombia) vs Vannes (Francia): Vannes (Francia) es 7,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-soacha-co-vs-vannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-soacha-co-vs-vannes-fr>
 - [Venta en Tandil (Argentina) vs Torres Novas (Portugal): Torres Novas (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-tandil-ar-vs-torres-novas-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-tandil-ar-vs-torres-novas-pt>
 - [Venta en Tigre (Argentina) vs Victoria (Canadá): Victoria (Canadá) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-tigre-ar-vs-victoria-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-tigre-ar-vs-victoria-ca>
 - [Venta en Tigre (Argentina) vs Vieira do Minho (Portugal): Tigre (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-tigre-ar-vs-vieira-do-minho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-tigre-ar-vs-vieira-do-minho-pt>
